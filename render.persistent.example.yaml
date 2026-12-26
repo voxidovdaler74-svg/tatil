@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: tatil-test
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --threads 4 --timeout 60 --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /health
+    disk:
+      name: test-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: ADMIN_LOGIN
+        value: admin
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_PATH
+        value: /var/data/tatil.sqlite3
+      - key: PYTHON_VERSION
+        value: 3.12.12

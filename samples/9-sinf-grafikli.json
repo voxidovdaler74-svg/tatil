@@ -1,0 +1,661 @@
+[
+  {
+    "text": "Grafikdan foydalanib, x = 2 bo‘lganda y ning qiymatini toping.",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "Grafik y = 2x + 1 funksiyaga tegishli. y = 2·2 + 1 = 5.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -4,
+      "x_max": 4,
+      "y_min": -6,
+      "y_max": 6,
+      "curves": [
+        {
+          "label": "",
+          "a": 0,
+          "c": 1,
+          "b": 2
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "$\\sqrt{81}+\\sqrt{64}-\\sqrt{25}$ ifodani hisoblang.",
+    "options": [
+      "10",
+      "12",
+      "16",
+      "14"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "9 + 8 − 5 = 12."
+  },
+  {
+    "text": "$\\frac{x^2-36}{x-6}$ ifodani $x\\neq6$ shartida soddalashtiring.",
+    "options": [
+      "x − 6",
+      "x + 36",
+      "x² + 6",
+      "x + 6"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "x² − 36 = (x − 6)(x + 6). Umumiy ko‘paytuvchi qisqarganda x + 6 qoladi."
+  },
+  {
+    "text": "Parabola uchining koordinatalarini aniqlang.",
+    "options": [
+      "(−2; −1)",
+      "(2; −1)",
+      "(2; 1)",
+      "(0; 3)"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "y = (x − 2)² − 1. Eng kichik qiymat −1, u x = 2 da erishiladi.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -3,
+      "x_max": 6,
+      "y_min": -3,
+      "y_max": 7,
+      "curves": [
+        {
+          "label": "",
+          "a": 1,
+          "c": 3,
+          "b": -4
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "$x^2-7x+12=0$ tenglamaning ildizlarini toping.",
+    "options": [
+      "1 va 12",
+      "−3 va −4",
+      "3 va 4",
+      "2 va 6"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "(x − 3)(x − 4) = 0."
+  },
+  {
+    "text": "$\\frac{2}{3}+\\frac{5}{6}$ ni hisoblang.",
+    "options": [
+      "$\\frac{7}{9}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{7}{6}$"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "Umumiy maxraj 6: 4/6 + 5/6 = 9/6 = 3/2."
+  },
+  {
+    "text": "Grafikdagi to‘g‘ri chiziqning Ox o‘qi bilan kesishish nuqtasining abssissasini toping.",
+    "options": [
+      "−2",
+      "3",
+      "2",
+      "−3"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "y = −x + 3. y = 0 bo‘lganda x = 3.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -4,
+      "x_max": 5,
+      "y_min": -4,
+      "y_max": 5,
+      "curves": [
+        {
+          "label": "",
+          "a": 0,
+          "c": 3,
+          "b": -1
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "$\\sqrt[3]{125}+\\sqrt{36}$ ni hisoblang.",
+    "options": [
+      "13",
+      "31",
+      "11",
+      "9"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "Kub ildiz 5, kvadrat ildiz 6. Yig‘indi 11."
+  },
+  {
+    "text": "$2x^2-5x+2=0$ tenglamaning diskriminantini toping.",
+    "options": [
+      "25",
+      "41",
+      "17",
+      "9"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "D = (−5)² − 4·2·2 = 25 − 16 = 9."
+  },
+  {
+    "text": "Ikki to‘g‘ri chiziqning kesishish nuqtasini grafikdan aniqlang.",
+    "options": [
+      "(0; 1)",
+      "(1; 2)",
+      "(3; 2)",
+      "(2; 3)"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "y = x + 1 va y = −x + 5. x + 1 = −x + 5, x = 2, y = 3.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -4,
+      "x_max": 5,
+      "y_min": -4,
+      "y_max": 6,
+      "curves": [
+        {
+          "label": "",
+          "a": 0,
+          "c": 1,
+          "b": 1
+        },
+        {
+          "label": "",
+          "a": 0,
+          "c": 5,
+          "b": -1
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "$\\sqrt{x+7}=5$ tenglamani yeching.",
+    "options": [
+      "12",
+      "18",
+      "32",
+      "25"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "x + 7 = 25, x = 18. Tekshirish: √25 = 5."
+  },
+  {
+    "text": "$\\frac{12}{x+1}=3$ tenglamani yeching.",
+    "options": [
+      "3",
+      "4",
+      "−1",
+      "5"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "x ≠ −1. 12 = 3(x + 1), x = 3."
+  },
+  {
+    "text": "Parabola Ox o‘qini qaysi abssissalarda kesadi?",
+    "options": [
+      "−2 va 2",
+      "−4 va 4",
+      "−1 va 1",
+      "0 va 4"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "y = x² − 4. y = 0 dan x² = 4, x = ±2.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "curves": [
+        {
+          "label": "",
+          "a": 1,
+          "c": -4,
+          "b": 0
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "$(3a^2b)^2$ ifodani soddalashtiring.",
+    "options": [
+      "$9a^4b^2$",
+      "$6a^4b^2$",
+      "$9a^2b^2$",
+      "$3a^4b^2$"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "3² = 9, (a²)² = a⁴, b² = b²."
+  },
+  {
+    "text": "$-3x+2\\geq11$ tengsizlikni yeching.",
+    "options": [
+      "$x\\geq-3$",
+      "$x\\leq3$",
+      "$x\\geq3$",
+      "$x\\leq-3$"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "−3x ≥ 9. Manfiy songa bo‘lganda tengsizlik belgisi almashadi: x ≤ −3."
+  },
+  {
+    "text": "Grafikdagi A va B nuqtalardan o‘tuvchi to‘g‘ri chiziqning burchak koeffitsiyentini toping.",
+    "options": [
+      "2",
+      "−2",
+      "1",
+      "3"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "A(−1; −1), B(2; 5). k = (5 − (−1))/(2 − (−1)) = 6/3 = 2.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -4,
+      "x_max": 4,
+      "y_min": -5,
+      "y_max": 6,
+      "curves": [
+        {
+          "label": "",
+          "a": 0,
+          "c": 1,
+          "b": 2
+        }
+      ],
+      "points": [
+        {
+          "label": "A",
+          "x": -1,
+          "y": -1
+        },
+        {
+          "label": "B",
+          "x": 2,
+          "y": 5
+        }
+      ],
+      "segments": []
+    }
+  },
+  {
+    "text": "Arifmetik progressiyada a₁ = 5 va d = 3. O‘ninchi hadni toping.",
+    "options": [
+      "30",
+      "32",
+      "29",
+      "35"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "a₁₀ = 5 + 9·3 = 32."
+  },
+  {
+    "text": "Geometrik progressiyada b₁ = 3 va q = 2. Beshinchi hadni toping.",
+    "options": [
+      "24",
+      "48",
+      "32",
+      "96"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "b₅ = 3·2⁴ = 48."
+  },
+  {
+    "text": "Parabolaning eng katta qiymatini grafikdan aniqlang.",
+    "options": [
+      "2",
+      "0",
+      "4",
+      "−4"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "y = 4 − x². x = 0 bo‘lganda maksimal qiymat 4.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "curves": [
+        {
+          "label": "",
+          "a": -1,
+          "c": 4,
+          "b": 0
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "Grafikda berilgan chiziq Oy o‘qini qaysi nuqtada kesadi?",
+    "options": [
+      "(2; 0)",
+      "(0; 2)",
+      "(−2; 0)",
+      "(0; −2)"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "y = x − 2. x = 0 da y = −2.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "curves": [
+        {
+          "label": "",
+          "a": 0,
+          "c": -2,
+          "b": 1
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "Chizmada berilgan to‘g‘ri burchakli uchburchakning gipotenuzasini toping.",
+    "options": [
+      "14 sm",
+      "13 sm",
+      "17 sm",
+      "12 sm"
+    ],
+    "answer": "B",
+    "type": "geometriya",
+    "explanation": "Pifagor teoremasi: √(5² + 12²) = √169 = 13 sm.",
+    "diagram": {
+      "type": "right_triangle",
+      "labels": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "base": "12 sm",
+        "height": "5 sm",
+        "hypotenuse": "?"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "To‘g‘ri to‘rtburchakning diagonal uzunligini toping.",
+    "options": [
+      "15 sm",
+      "19 sm",
+      "23 sm",
+      "17 sm"
+    ],
+    "answer": "D",
+    "type": "geometriya",
+    "explanation": "d = √(8² + 15²) = √289 = 17 sm.",
+    "diagram": {
+      "type": "rectangle",
+      "labels": {
+        "width": "15 sm",
+        "height": "8 sm",
+        "diagonal": "?"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Aylananing radiusi chizmada berilgan. Aylana uzunligini π orqali ifodalang.",
+    "options": [
+      "12π sm",
+      "36π sm",
+      "6π sm",
+      "24π sm"
+    ],
+    "answer": "A",
+    "type": "geometriya",
+    "explanation": "L = 2πr = 2π·6 = 12π sm.",
+    "diagram": {
+      "type": "circle",
+      "labels": {
+        "O": "O",
+        "A": "A",
+        "radius": "6 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Chizmadagi trapetsiyaning yuzini toping.",
+    "options": [
+      "84 sm²",
+      "72 sm²",
+      "168 sm²",
+      "96 sm²"
+    ],
+    "answer": "A",
+    "type": "geometriya",
+    "explanation": "S = (10 + 18)·6/2 = 84 sm².",
+    "diagram": {
+      "type": "trapezoid",
+      "labels": {
+        "top": "10 sm",
+        "base": "18 sm",
+        "height": "6 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Kvadratning diagonali qancha?",
+    "options": [
+      "14 sm",
+      "$14\\sqrt{2}$ sm",
+      "$7\\sqrt{2}$ sm",
+      "49 sm"
+    ],
+    "answer": "C",
+    "type": "geometriya",
+    "explanation": "d = a√2 = 7√2 sm.",
+    "diagram": {
+      "type": "square",
+      "labels": {
+        "side": "7 sm",
+        "diagonal": "?"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Chizmadagi uchburchakning yuzini toping.",
+    "options": [
+      "60 sm²",
+      "48 sm²",
+      "36 sm²",
+      "96 sm²"
+    ],
+    "answer": "B",
+    "type": "geometriya",
+    "explanation": "S = 12·8/2 = 48 sm².",
+    "diagram": {
+      "type": "triangle",
+      "labels": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "base": "12 sm",
+        "height": "8 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Chizmada B burchak $\\alpha$. $\\sin\\alpha$ ning qiymatini toping.",
+    "options": [
+      "$\\frac{8}{17}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{15}{17}$",
+      "$\\frac{17}{8}$"
+    ],
+    "answer": "A",
+    "type": "geometriya",
+    "explanation": "B burchakka qarshi katet 8 sm, gipotenuza 17 sm. sin α = 8/17.",
+    "diagram": {
+      "type": "right_triangle",
+      "labels": {
+        "A": "A",
+        "B": "B (α)",
+        "C": "C",
+        "height": "8 sm",
+        "base": "15 sm",
+        "hypotenuse": "17 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Chizmada berilgan diametrdan foydalanib, doiraning yuzini π orqali ifodalang.",
+    "options": [
+      "25π sm²",
+      "10π sm²",
+      "50π sm²",
+      "100π sm²"
+    ],
+    "answer": "A",
+    "type": "geometriya",
+    "explanation": "Diametr 10 sm, radius 5 sm. S = π·5² = 25π sm².",
+    "diagram": {
+      "type": "circle",
+      "labels": {
+        "O": "O",
+        "diameter": "10 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Koordinata tekisligidagi A va B nuqtalar orasidagi masofani toping.",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": "C",
+    "type": "geometriya",
+    "explanation": "A(−2; −1), B(1; 3). AB = √(3² + 4²) = 5.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "curves": [],
+      "points": [
+        {
+          "label": "A",
+          "x": -2,
+          "y": -1
+        },
+        {
+          "label": "B",
+          "x": 1,
+          "y": 3
+        }
+      ],
+      "segments": [
+        {
+          "label": "",
+          "y2": 3,
+          "x2": 1,
+          "y1": -1,
+          "x1": -2
+        }
+      ]
+    }
+  },
+  {
+    "text": "Koordinata tekisligida AB kesmaning o‘rta nuqtasi koordinatalarini toping.",
+    "options": [
+      "(2; 1)",
+      "(−1; 2)",
+      "(1; −2)",
+      "(1; 2)"
+    ],
+    "answer": "D",
+    "type": "geometriya",
+    "explanation": "A(−2; 0), B(4; 4). M = ((−2+4)/2; (0+4)/2) = (1; 2).",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "curves": [],
+      "points": [
+        {
+          "label": "A",
+          "x": -2,
+          "y": 0
+        },
+        {
+          "label": "B",
+          "x": 4,
+          "y": 4
+        }
+      ],
+      "segments": [
+        {
+          "label": "",
+          "y2": 4,
+          "x2": 4,
+          "y1": 0,
+          "x1": -2
+        }
+      ]
+    }
+  }
+]

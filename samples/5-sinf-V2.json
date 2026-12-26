@@ -1,0 +1,390 @@
+[
+  {
+    "text": "456 + 287 ni hisoblang.",
+    "options": [
+      "743",
+      "643",
+      "733",
+      "753"
+    ],
+    "answer": "A",
+    "type": "matematika",
+    "explanation": "456 + 287 = 743."
+  },
+  {
+    "text": "1000 − 368 ni hisoblang.",
+    "options": [
+      "732",
+      "632",
+      "638",
+      "642"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "1000 − 368 = 632."
+  },
+  {
+    "text": "32 × 14 nechaga teng?",
+    "options": [
+      "468",
+      "428",
+      "448",
+      "438"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "32 × 14 = 448."
+  },
+  {
+    "text": "945 : 15 ni hisoblang.",
+    "options": [
+      "73",
+      "63",
+      "53",
+      "65"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "15 × 63 = 945."
+  },
+  {
+    "text": "72 − 6 × 8 ni hisoblang.",
+    "options": [
+      "528",
+      "24",
+      "32",
+      "48"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "Avval 6 × 8 = 48, so‘ng 72 − 48 = 24."
+  },
+  {
+    "text": "(48 + 36) : 7 ni hisoblang.",
+    "options": [
+      "13",
+      "14",
+      "11",
+      "12"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "84 : 7 = 12."
+  },
+  {
+    "text": "9 ning kvadrati nechaga teng?",
+    "options": [
+      "81",
+      "18",
+      "99",
+      "72"
+    ],
+    "answer": "A",
+    "type": "matematika",
+    "explanation": "9 × 9 = 81."
+  },
+  {
+    "text": "240 ning choragini toping.",
+    "options": [
+      "80",
+      "40",
+      "120",
+      "60"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "240 : 4 = 60."
+  },
+  {
+    "text": "Eng katta uch xonali sonni toping.",
+    "options": [
+      "100",
+      "999",
+      "1000",
+      "990"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "Eng katta uch xonali son 999."
+  },
+  {
+    "text": "675 sonini o‘nliklargacha yaxlitlang.",
+    "options": [
+      "680",
+      "700",
+      "670",
+      "675"
+    ],
+    "answer": "A",
+    "type": "matematika",
+    "explanation": "Birlik 5 bo‘lgani uchun 680 ga yaxlitlanadi."
+  },
+  {
+    "text": "3/8 + 2/8 ni hisoblang.",
+    "options": [
+      "6/8",
+      "5/8",
+      "5/16",
+      "1/8"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "Maxraj bir xil, suratlar qo‘shiladi: 5/8."
+  },
+  {
+    "text": "7/9 − 4/9 ni qisqarmagan ko‘rinishda yozing.",
+    "options": [
+      "3/18",
+      "4/9",
+      "3/9",
+      "2/9"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "7 − 4 = 3, maxraj 9."
+  },
+  {
+    "text": "36 ning 2/3 qismini toping.",
+    "options": [
+      "27",
+      "18",
+      "12",
+      "24"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "36 : 3 × 2 = 24."
+  },
+  {
+    "text": "Qaysi kasr eng katta?",
+    "options": [
+      "2/10",
+      "6/10",
+      "7/10",
+      "4/10"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "Maxrajlar teng, 7 eng katta surat."
+  },
+  {
+    "text": "4,5 + 2,3 ni hisoblang.",
+    "options": [
+      "2,2",
+      "7,8",
+      "6,8",
+      "6,7"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "4,5 + 2,3 = 6,8."
+  },
+  {
+    "text": "9,6 − 3,2 ni hisoblang.",
+    "options": [
+      "5,4",
+      "7,4",
+      "6,2",
+      "6,4"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "9,6 − 3,2 = 6,4."
+  },
+  {
+    "text": "x + 37 = 92. x ni toping.",
+    "options": [
+      "55",
+      "45",
+      "129",
+      "65"
+    ],
+    "answer": "A",
+    "type": "matematika",
+    "explanation": "92 − 37 = 55."
+  },
+  {
+    "text": "5x = 85. x ni toping.",
+    "options": [
+      "15",
+      "18",
+      "17",
+      "16"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "85 : 5 = 17."
+  },
+  {
+    "text": "x − 24 = 41. x ni toping.",
+    "options": [
+      "55",
+      "64",
+      "17",
+      "65"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "41 + 24 = 65."
+  },
+  {
+    "text": "Tomoni 9 sm bo‘lgan kvadrat perimetri qancha?",
+    "options": [
+      "18 sm",
+      "27 sm",
+      "36 sm",
+      "81 sm"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "4 × 9 = 36 sm.",
+    "diagram": {
+      "type": "square",
+      "labels": {
+        "side": "9 sm",
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Uzunligi 12 sm va eni 5 sm bo‘lgan to‘g‘ri to‘rtburchak yuzi qancha?",
+    "options": [
+      "34 sm²",
+      "50 sm²",
+      "17 sm²",
+      "60 sm²"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "12 × 5 = 60 sm².",
+    "diagram": {
+      "type": "rectangle",
+      "labels": {
+        "width": "12 sm",
+        "height": "5 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Uchburchak tomonlari 5 sm, 6 sm, 7 sm. Perimetri qancha?",
+    "options": [
+      "18 sm",
+      "17 sm",
+      "12 sm",
+      "19 sm"
+    ],
+    "answer": "A",
+    "type": "matematika",
+    "explanation": "5 + 6 + 7 = 18 sm.",
+    "diagram": {
+      "type": "triangle",
+      "labels": {
+        "base": "7 sm",
+        "left": "5 sm",
+        "right": "6 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "3 m 25 sm necha santimetr?",
+    "options": [
+      "305 sm",
+      "350 sm",
+      "325 sm",
+      "3025 sm"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "300 + 25 = 325 sm."
+  },
+  {
+    "text": "2 soat 15 daqiqa necha daqiqa?",
+    "options": [
+      "125 daqiqa",
+      "115 daqiqa",
+      "135 daqiqa",
+      "215 daqiqa"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "120 + 15 = 135 daqiqa."
+  },
+  {
+    "text": "4 kg 250 g necha gramm?",
+    "options": [
+      "4500 g",
+      "4250 g",
+      "4000 g",
+      "4025 g"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "4000 + 250 = 4250 g."
+  },
+  {
+    "text": "6 qutining har birida 18 ta qalam bor. Jami nechta qalam?",
+    "options": [
+      "98",
+      "108",
+      "118",
+      "96"
+    ],
+    "answer": "B",
+    "type": "matematika",
+    "explanation": "6 × 18 = 108."
+  },
+  {
+    "text": "Bir kitob 12000 so‘m. 3 ta kitob qancha turadi?",
+    "options": [
+      "24000 so‘m",
+      "38000 so‘m",
+      "36000 so‘m",
+      "32000 so‘m"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "12000 × 3 = 36000 so‘m."
+  },
+  {
+    "text": "96 ta olma 8 bolaga teng taqsimlandi. Har biriga nechta olma tegdi?",
+    "options": [
+      "14",
+      "16",
+      "12",
+      "11"
+    ],
+    "answer": "C",
+    "type": "matematika",
+    "explanation": "96 : 8 = 12."
+  },
+  {
+    "text": "Avtobusda 42 yo‘lovchi bor edi. 15 kishi tushdi, 8 kishi chiqdi. Nechta yo‘lovchi qoldi?",
+    "options": [
+      "35",
+      "27",
+      "34",
+      "43"
+    ],
+    "answer": "A",
+    "type": "matematika",
+    "explanation": "42 − 15 + 8 = 35."
+  },
+  {
+    "text": "Kitob 150 bet. O‘quvchi 65 bet, keyin 35 bet o‘qidi. Necha bet qoldi?",
+    "options": [
+      "55",
+      "60",
+      "45",
+      "50"
+    ],
+    "answer": "D",
+    "type": "matematika",
+    "explanation": "150 − 65 − 35 = 50."
+  }
+]

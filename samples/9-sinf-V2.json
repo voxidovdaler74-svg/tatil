@@ -1,0 +1,492 @@
+[
+  {
+    "text": "3x − 7 = 14 tenglamani yeching.",
+    "options": [
+      "6",
+      "9",
+      "5",
+      "7"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "3x = 21, x = 7."
+  },
+  {
+    "text": "x² − 5x + 6 = 0 tenglamaning ildizlarini toping.",
+    "options": [
+      "1 va 6",
+      "−1 va 6",
+      "−2 va −3",
+      "2 va 3"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "(x − 2)(x − 3) = 0."
+  },
+  {
+    "text": "x² − 4x + 1 = 0 tenglamaning diskriminantini toping.",
+    "options": [
+      "16",
+      "12",
+      "8",
+      "20"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "D = (−4)² − 4·1·1 = 12."
+  },
+  {
+    "text": "Grafikka qarang. x = 3 bo‘lganda y ning qiymati nechaga teng?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "Grafikda x = 3 nuqtasiga y = 3 mos keladi.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -5,
+      "x_max": 5,
+      "y_min": -5,
+      "y_max": 5,
+      "curves": [
+        {
+          "label": "",
+          "c": -3,
+          "a": 0,
+          "b": 2
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "x + y = 9 va x − y = 3 tenglamalar sistemasida x ni toping.",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "12"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "Tenglamalarni qo‘shamiz: 2x = 12, x = 6."
+  },
+  {
+    "text": "$\\sqrt{144}+\\sqrt{25}$ ni hisoblang.",
+    "options": [
+      "17",
+      "13",
+      "19",
+      "169"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "12 + 5 = 17."
+  },
+  {
+    "text": "(2a³b²)² ifodani soddalashtiring.",
+    "options": [
+      "4a⁶b⁴",
+      "4a⁶b²",
+      "2a⁶b⁴",
+      "4a⁵b⁴"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "Har bir ko‘paytuvchini kvadratga oshiramiz: 4a⁶b⁴."
+  },
+  {
+    "text": "(x − 4)(x + 4) ifodani soddalashtiring.",
+    "options": [
+      "x² − 8x + 16",
+      "x² + 16",
+      "x² − 16",
+      "x² − 8"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "Kvadratlar ayirmasi: x² − 4²."
+  },
+  {
+    "text": "2³ · 2⁴ ni hisoblang.",
+    "options": [
+      "128",
+      "32",
+      "256",
+      "64"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "2³ · 2⁴ = 2⁷ = 128."
+  },
+  {
+    "text": "5x − 2 > 13 tengsizlikni yeching.",
+    "options": [
+      "x > 3",
+      "x < 3",
+      "x < 5",
+      "x > 5"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "5x > 15, demak x > 3."
+  },
+  {
+    "text": "|x − 2| = 5 tenglamaning yechimlarini toping.",
+    "options": [
+      "−5 va 5",
+      "−3 va 7",
+      "3 va 7",
+      "−7 va 3"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "x − 2 = ±5, shuning uchun x = −3 yoki 7."
+  },
+  {
+    "text": "3, 7, 11, 15, ... arifmetik progressiyaning 8-hadini toping.",
+    "options": [
+      "32",
+      "31",
+      "35",
+      "27"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "a₈ = 3 + 7·4 = 31."
+  },
+  {
+    "text": "2, 6, 18, ... geometrik progressiyaning 5-hadini toping.",
+    "options": [
+      "108",
+      "486",
+      "54",
+      "162"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "b₅ = 2·3⁴ = 162."
+  },
+  {
+    "text": "x² − 9 = 0 tenglamaning ildizlarini toping.",
+    "options": [
+      "1 va 9",
+      "−3 va 3",
+      "−9 va 9",
+      "0 va 9"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "x² = 9, x = ±3."
+  },
+  {
+    "text": "$\\frac{x^2-25}{x-5}$ ifoda $x\\neq5$ shartida nimaga teng?",
+    "options": [
+      "x² + 5",
+      "x + 5",
+      "x + 25",
+      "x − 5"
+    ],
+    "answer": "B",
+    "type": "algebra",
+    "explanation": "Surat (x − 5)(x + 5) ga ajraladi; x − 5 qisqaradi."
+  },
+  {
+    "text": "200 000 so‘mlik mahsulot narxi 15% ga kamaydi. Yangi narx qancha?",
+    "options": [
+      "170 000 so‘m",
+      "185 000 so‘m",
+      "230 000 so‘m",
+      "175 000 so‘m"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "200 000 · 0,85 = 170 000 so‘m."
+  },
+  {
+    "text": "Parabola grafigiga qarang. Uning uchining x koordinatasini toping.",
+    "options": [
+      "−3",
+      "6",
+      "−6",
+      "3"
+    ],
+    "answer": "D",
+    "type": "algebra",
+    "explanation": "x = −b/(2a) = 6/2 = 3.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -2,
+      "x_max": 8,
+      "y_min": -4,
+      "y_max": 10,
+      "curves": [
+        {
+          "label": "",
+          "c": 8,
+          "a": 1,
+          "b": -6
+        }
+      ],
+      "points": [],
+      "segments": []
+    }
+  },
+  {
+    "text": "4/(x − 2) = 2 tenglamani yeching.",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "0"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "x ≠ 2. 4 = 2(x − 2), x = 4."
+  },
+  {
+    "text": "$\\sqrt{x+3}=4$ tenglamani yeching.",
+    "options": [
+      "16",
+      "19",
+      "13",
+      "1"
+    ],
+    "answer": "C",
+    "type": "algebra",
+    "explanation": "x + 3 = 16, x = 13; tekshirishda √16 = 4."
+  },
+  {
+    "text": "x² + 2x − 8 = 0 tenglamaning ildizlari ko‘paytmasini toping.",
+    "options": [
+      "−8",
+      "−2",
+      "8",
+      "2"
+    ],
+    "answer": "A",
+    "type": "algebra",
+    "explanation": "Viyet teoremasiga ko‘ra x₁x₂ = c/a = −8."
+  },
+  {
+    "text": "To‘g‘ri burchakli uchburchakning katetlari 6 sm va 8 sm. Gipotenuzasini toping.",
+    "options": [
+      "12 sm",
+      "14 sm",
+      "10 sm",
+      "7 sm"
+    ],
+    "answer": "C",
+    "type": "geometriya",
+    "explanation": "Pifagor teoremasi: √(36 + 64) = 10 sm.",
+    "diagram": {
+      "type": "right_triangle",
+      "labels": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "base": "8 sm",
+        "height": "6 sm",
+        "hypotenuse": "?"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Uchburchakning ikki burchagi 45° va 65°. Uchinchi burchagini toping.",
+    "options": [
+      "80°",
+      "90°",
+      "60°",
+      "70°"
+    ],
+    "answer": "D",
+    "type": "geometriya",
+    "explanation": "180° − 45° − 65° = 70°."
+  },
+  {
+    "text": "Radiusi 7 sm bo‘lgan aylananing uzunligini toping (π orqali).",
+    "options": [
+      "14π sm",
+      "49π sm",
+      "28π sm",
+      "7π sm"
+    ],
+    "answer": "A",
+    "type": "geometriya",
+    "explanation": "L = 2πr = 14π sm.",
+    "diagram": {
+      "type": "circle",
+      "labels": {
+        "O": "O",
+        "A": "A",
+        "radius": "7 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Radiusi 5 sm bo‘lgan doiraning yuzini toping (π orqali).",
+    "options": [
+      "10π sm²",
+      "5π sm²",
+      "25π sm²",
+      "50π sm²"
+    ],
+    "answer": "C",
+    "type": "geometriya",
+    "explanation": "S = πr² = 25π sm².",
+    "diagram": {
+      "type": "circle",
+      "labels": {
+        "O": "O",
+        "radius": "5 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Tomonlari 9 sm va 12 sm bo‘lgan to‘g‘ri to‘rtburchakning diagonalini toping.",
+    "options": [
+      "21 sm",
+      "13 sm",
+      "15 sm",
+      "18 sm"
+    ],
+    "answer": "C",
+    "type": "geometriya",
+    "explanation": "d = √(9² + 12²) = √225 = 15 sm.",
+    "diagram": {
+      "type": "rectangle",
+      "labels": {
+        "width": "12 sm",
+        "height": "9 sm",
+        "diagonal": "?"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Uchburchakning asosi 14 sm, shu asosga tushirilgan balandligi 9 sm. Yuzini toping.",
+    "options": [
+      "72 sm²",
+      "126 sm²",
+      "63 sm²",
+      "46 sm²"
+    ],
+    "answer": "C",
+    "type": "geometriya",
+    "explanation": "S = ah/2 = 14·9/2 = 63 sm².",
+    "diagram": {
+      "type": "triangle",
+      "labels": {
+        "base": "14 sm",
+        "height": "9 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Trapetsiyaning asoslari 8 sm va 16 sm, balandligi 5 sm. Yuzini toping.",
+    "options": [
+      "40 sm²",
+      "60 sm²",
+      "120 sm²",
+      "80 sm²"
+    ],
+    "answer": "B",
+    "type": "geometriya",
+    "explanation": "S = (8 + 16)·5/2 = 60 sm².",
+    "diagram": {
+      "type": "trapezoid",
+      "labels": {
+        "top": "8 sm",
+        "base": "16 sm",
+        "height": "5 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "Ikki o‘xshash uchburchakning mos tomonlari nisbati 2:3. Yuzalari nisbatini toping.",
+    "options": [
+      "3:2",
+      "4:9",
+      "2:3",
+      "8:27"
+    ],
+    "answer": "B",
+    "type": "geometriya",
+    "explanation": "Yuzalar nisbati o‘xshashlik koeffitsiyentining kvadratiga teng: 4:9."
+  },
+  {
+    "text": "To‘g‘ri burchakli uchburchakda α burchakka qarshi katet 5 sm, gipotenuza 13 sm. sin α ni toping.",
+    "options": [
+      "5/12",
+      "5/13",
+      "12/13",
+      "13/5"
+    ],
+    "answer": "B",
+    "type": "geometriya",
+    "explanation": "sin α = qarshi katet / gipotenuza = 5/13.",
+    "diagram": {
+      "type": "right_triangle",
+      "labels": {
+        "B": "α",
+        "height": "5 sm",
+        "hypotenuse": "13 sm"
+      },
+      "caption": ""
+    }
+  },
+  {
+    "text": "A(1; 2) va B(7; 10) nuqtalar orasidagi masofani toping.",
+    "options": [
+      "12",
+      "8",
+      "14",
+      "10"
+    ],
+    "answer": "D",
+    "type": "geometriya",
+    "explanation": "AB = √((7 − 1)² + (10 − 2)²) = √100 = 10.",
+    "diagram": {
+      "type": "graph",
+      "caption": "",
+      "x_min": -2,
+      "x_max": 10,
+      "y_min": -2,
+      "y_max": 12,
+      "curves": [],
+      "points": [
+        {
+          "label": "A",
+          "y": 2,
+          "x": 1
+        },
+        {
+          "label": "B",
+          "y": 10,
+          "x": 7
+        }
+      ],
+      "segments": [
+        {
+          "label": "",
+          "y2": 10,
+          "y1": 2,
+          "x1": 1,
+          "x2": 7
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,34 @@
+test_accounts (test_http.HTTPTests.test_accounts) ... skipped 'Flask va python-dotenv o‘rnatilmagan'
+test_expiry_and_grade_isolation (test_http.HTTPTests.test_expiry_and_grade_isolation) ... skipped 'Flask va python-dotenv o‘rnatilmagan'
+test_full_flow (test_http.HTTPTests.test_full_flow) ... skipped 'Flask va python-dotenv o‘rnatilmagan'
+test_migration (test_http.HTTPTests.test_migration) ... skipped 'Flask va python-dotenv o‘rnatilmagan'
+test_bad_count (test_logic.LogicTests.test_bad_count) ... ok
+test_bad_day_time (test_logic.LogicTests.test_bad_day_time) ... ok
+test_bad_mix (test_logic.LogicTests.test_bad_mix) ... ok
+test_duplicate_options (test_logic.LogicTests.test_duplicate_options) ... ok
+test_invalid_answer (test_logic.LogicTests.test_invalid_answer) ... ok
+test_rank_excludes_practice_and_tie (test_logic.LogicTests.test_rank_excludes_practice_and_tie) ... ok
+test_scoring_timeout_no_key (test_logic.LogicTests.test_scoring_timeout_no_key) ... ok
+test_valid_both_grades (test_logic.LogicTests.test_valid_both_grades) ... ok
+test_invalid_images (test_v3.ImageValidation.test_invalid_images) ... ok
+test_png (test_v3.ImageValidation.test_png) ... ok
+test_all_shapes (test_visuals.VisualTests.test_all_shapes) ... ok
+test_bad_diagrams (test_visuals.VisualTests.test_bad_diagrams) ... ok
+test_old_compatible (test_visuals.VisualTests.test_old_compatible) ... ok
+test_public_and_result (test_visuals.VisualTests.test_public_and_result) ... ok
+test_samples (test_visuals.VisualTests.test_samples) ... ok
+test_validation_message (test_visuals.VisualTests.test_validation_message) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.010s
+
+OK (skipped=4)
+
+JavaScript: node --check barcha static/*.js — PASS.
+Python: compileall — PASS.
+Node renderer: PASS (60 sample questions, 13 diagrams).
+Chromium 390px isolated renderer: PASS (30 questions, fraction/roots, SVG shape/graph, no horizontal overflow).
+Jinja templates and literal DOM IDs: PASS.
+Three sample JSON files: validated.
+Actual Flask HTTP tests: 4 skipped; Flask could not be installed in this environment. Full live deploy not performed.
+Real photo: remote source configured; download blocked, local image not bundled. download-photo.ps1 included.
